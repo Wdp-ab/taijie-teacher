@@ -1,0 +1,4 @@
+node_modules/
+.test/
+*.log
+台阶教师.html

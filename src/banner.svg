@@ -1,0 +1,50 @@
+<svg viewBox="0 0 590 202" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <defs>
+  <linearGradient id="bGlass" x2="1" y2=".7"><stop stop-color="#bff9dc"/><stop offset="1" stop-color="#4dccae"/></linearGradient>
+  <linearGradient id="bTop" x2=".1" y2="1"><stop stop-color="#f6fff1"/><stop offset="1" stop-color="#77dec1"/></linearGradient>
+  <linearGradient id="bSide" x1=".3" y1="0" x2=".5" y2="1"><stop stop-color="#37bdac"/><stop offset="1" stop-color="#108b80"/></linearGradient>
+  <linearGradient id="bGold" x2=".7" y2=".9"><stop stop-color="#fff6c0"/><stop offset="1" stop-color="#ffca58"/></linearGradient>
+  <radialGradient id="bBall" cx=".3" cy=".23" r=".78"><stop stop-color="#fff7c0"/><stop offset=".5" stop-color="#ffcd60"/><stop offset="1" stop-color="#efa02e"/></radialGradient>
+  <pattern id="tick" x="0" width="9" height="10" patternUnits="userSpaceOnUse"><path d="M.8 0V7" stroke="#af7322" stroke-width="1.4"/></pattern>
+ </defs>
+ <g stroke="#348e85" stroke-width="1.3" stroke-linecap="round">
+  <path d="M46 139Q136 36 227 140T445 76" stroke-dasharray="4 6" opacity=".58"/>
+  <path d="M396 35c105-22 157 27 139 111" stroke-dasharray="4 6" opacity=".59"/>
+  <circle cx="80" cy="108" r="3.6" fill="#34af99" stroke="none"/>
+  <circle cx="523" cy="65" r="4" fill="#fff"/>
+  <path d="M76 52h10m-5-5v10m154 96h10m-5-5v10m241-121h10m-5-5v10" stroke-width="1.8"/>
+ </g>
+ <g transform="translate(107 38) rotate(-7 58 66)" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 104H124m-6-5 6 5-6 5M57 124V6l-5 6m5-6 5 6" stroke="#308178" stroke-width="1.6"/>
+  <path d="M8 26Q59 196 111 26" transform="translate(0 -20)" stroke="#129987" stroke-width="3"/>
+  <path d="M17 104V34H102V104" stroke="#149785" stroke-dasharray="3 4" opacity=".6"/>
+  <g stroke="#007d6f" stroke-width="1.6" fill="#fff"><circle cx="17" cy="34" r="4.1"/><circle cx="102" cy="34" r="4.1"/></g>
+  <circle cx="59" cy="91" r="4.5" fill="#078478"/>
+  <g font-family="Cambria,Georgia,serif" font-style="italic" font-size="16" fill="#286c61"><text x="130" y="109">x</text><text x="42" y="6">y</text><text x="40" y="121">O</text></g>
+ </g>
+ <g transform="translate(247 29)" stroke="#188b7a" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M-18 115l82-41 99 38-86 48z" fill="#239889" opacity=".15" stroke="none"/>
+   <path d="M7 37l69 32v86L7 120z" fill="url(#bGlass)" stroke-width="1.6"/>
+   <path d="M76 69l71-34v84l-71 36z" fill="url(#bSide)" stroke-width="1.6"/>
+   <path d="M7 37L76 3l71 32-71 34z" fill="url(#bTop)" stroke-width="1.6"/>
+   <path d="M76 3v81L7 120m69-36 71 35M7 37l140 82" stroke-width="1.35" stroke-dasharray="4 5" opacity=".75"/>
+   <path d="M11 40l65 32v79m0-79 67-35" stroke="#fbfffa" opacity=".75" stroke-width="1.7"/>
+   <path d="M18 54l12 6m-12 1 6 3" stroke="#fff" opacity=".65" stroke-width="2"/>
+   <g stroke="none" fill="#007c70"><circle cx="7" cy="37" r="3.4"/><circle cx="147" cy="35" r="3.4"/><circle cx="76" cy="69" r="3.4"/><circle cx="76" cy="155" r="3.4"/></g>
+ </g>
+ <g transform="translate(367 72) rotate(-8 82 54)" stroke-linejoin="round">
+  <path d="M3 115V6l165 109Z" fill="#19876c" opacity=".16" transform="translate(5 7)"/>
+  <path d="M3 115V6l165 109Z M30 92V54l58 38Z" fill="#ebaa33" fill-rule="evenodd" stroke="#b97d20" stroke-width="1.5"/>
+  <path d="M3 110V1l165 109Z M30 88V50l58 38Z" fill="url(#bGold)" fill-rule="evenodd" stroke="#c78a21" stroke-width="1.5"/>
+  <path d="M7 105V9l147 97" stroke="#fff8d2" stroke-width="2"/>
+  <path d="M8 108h137v-9H8Z" fill="url(#tick)"/>
+  <path d="M10 95h9M10 85h6M10 75h6M10 65h6M10 55h9M10 45h6M10 35h6M10 25h6M27 108v-13m45 13v-13m45 13v-13" stroke="#af7322" stroke-width="1.4"/>
+ </g>
+ <g transform="translate(421 48) rotate(-21)">
+  <ellipse rx="56" ry="16" fill="none" stroke="#187e75" stroke-width="1.3" stroke-dasharray="4 4"/>
+  <circle r="26" fill="url(#bBall)" stroke="#cf9127" stroke-width="1.2"/>
+  <path d="M-56 0a56 16 0 0 0 112 0" stroke="#137c72" stroke-width="1.5"/>
+  <circle cx="33" cy="13" r="4.5" fill="#148273"/>
+ </g>
+ <g transform="translate(530 142) rotate(-14)" fill="#328779" font-family="Cambria,Georgia,serif" font-style="italic" font-size="28"><text>π</text></g>
+</svg>

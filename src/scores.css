@@ -1,0 +1,72 @@
+.sc-grid {
+  display: grid;
+  grid-template-columns: minmax(292px, 32%) minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.sc-control, .sc-results, .sc-grid .panel { min-width: 0; }
+.sc-grid .sc-control .panel { gap: 13px; }
+.sc-grid .sc-modes { width: 100%; display: flex; }
+.sc-grid .sc-modes button { flex: 1 0 auto; min-width: 0; white-space: nowrap; padding-inline: 6px; }
+.sc-grid .sc-caption { font-size: 13px; font-weight: 550; margin-bottom: 7px; }
+.sc-caption button, .sc-ai summary { color: var(--brand); cursor: pointer; font-size: 13px; }
+.sc-caption button:hover, .sc-ai summary:hover { text-decoration: underline; }
+.sc-grid #sc-data {
+  display: block;
+  margin: 0;
+  min-height: 120px;
+  height: 143px;
+  overflow: auto;
+  tab-size: 6;
+  resize: vertical;
+  line-height: 1.65;
+  font: 14px/1.65 Consolas, 'Microsoft YaHei', monospace;
+  background: var(--bg);
+}
+.sc-grid .sc-results { gap: 18px; }
+.sc-grid .sc-privacy { display: flex; align-items: flex-start; gap: 7px; font-size: 12px; }
+.sc-privacy svg { flex: none; margin-top: 1px; color: var(--brand); }
+.sc-grid .sc-ai .btn { width: 100%; padding-inline: 5px; white-space: normal; }
+.sc-ai pre { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 13px; line-height: 1.7; max-height: 265px; padding: 10px; overflow-y: auto; background: var(--bg); border-radius: 10px; }
+.sc-ai .btn:disabled { cursor: not-allowed; opacity: .55; }
+.sc-grid .sc-kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.sc-kpis div { min-width: 0; padding-block: 7px; }
+.sc-kpis span { display: block; color: var(--muted); font-size: 13px; }
+.sc-kpis strong { display: block; margin-top: 6px; font-size: clamp(19px,1.65vw,26px); font-weight: 650; letter-spacing: -.045em; overflow-wrap: anywhere; }
+.sc-kpis div:first-child strong { color: var(--brand); }
+.sc-grid .sc-lines { font-size: 13px; color: var(--muted); line-height: 1.7; border-top: 1px solid var(--line); padding-top: 13px; }
+.sc-bands { display: grid; gap: 19px; padding: 6px 0; }
+.sc-bands > div { display: grid; grid-template-columns: minmax(86px,auto) minmax(30px,1fr) 108px; align-items: center; gap: 12px; font-size: 13px; }
+.sc-bands > div > span:last-child { text-align: right; color: var(--muted); }
+.sc-meter { display: inline-block; vertical-align: middle; background: var(--bg); border-radius: 5px; height: 11px; overflow: hidden; }
+.sc-meter i { background: var(--brand); height: 100%; display: block; border-radius: inherit; }
+.sc-bands > div:nth-child(2) i { opacity: .85; }
+.sc-bands > div:nth-child(3) i { opacity: .68; }
+.sc-bands > div:nth-child(4) i { opacity: .52; }
+.sc-bands > div:nth-child(5) i { background: #d7944a; }
+.sc-over { overflow: auto; max-height: 385px; }
+.sc-grid table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 13px; text-align: right; white-space: nowrap; }
+.sc-grid :is(td,th) { padding: 11px 8px; border-bottom: 1px solid var(--line); text-align: right; font-weight: 450; }
+.sc-grid th { position: sticky; top: 0; background-color: var(--bg); color: var(--muted); }
+.sc-grid :is(td,th):first-child { text-align: left; }
+.sc-grid tr:last-child td { border-bottom: 0; }
+.sc-grid td .sc-meter { width: 65px; margin-right: 8px; height: 8px; vertical-align: 1px; }
+.sc-grid .sc-issue { display: flex; align-items: center; justify-content: center; flex-direction: column; text-align: center; gap: 12px; padding: 68px 26px; }
+.sc-grid .sc-issue svg { color: var(--brand); margin-bottom: 4px; }
+@media (max-width:1240px) {
+  .sc-grid { gap: 15px; }
+  .sc-grid .panel { padding: 17px; }
+  .sc-grid td .sc-meter { display: none; }
+  .sc-grid .sc-kpis { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width:1000px) {
+  .sc-grid { grid-template-columns: minmax(0,1fr); }
+  .sc-control { display: contents !important; }
+  .sc-ai { order: 3; }
+}
+@media (max-width:520px) {
+  .sc-grid .panel { padding: 14px; }
+  .sc-bands > div { font-size: 12px; gap: 6px; grid-template-columns: 77px minmax(20px,1fr) 94px; }
+}

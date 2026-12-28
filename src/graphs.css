@@ -1,0 +1,62 @@
+.tj-graph .panel,.tj-graph .row,.tj-graph .grow { min-width:0 }
+.tj-graph [hidden] { display:none!important }
+.tj-graph .tj-visual { padding:18px; gap:14px }
+.tj-graph .tj-exprs { gap:10px }
+.tj-graph .tj-fn-field,.tj-graph .tj-fn-field label { gap:5px; flex-wrap:nowrap }
+.tj-graph .tj-fn-field input { padding:8px 9px; font:15px/1.4 Consolas,monospace }
+.tj-graph .tj-fn-field button { width:24px; min-width:24px }
+.tj-graph .tj-var { font:italic 20px/1.2 Georgia,serif; display:block; color:var(--brand); white-space:nowrap }
+.tj-graph details { font-size:12px; line-height:1.75 }
+.tj-graph details summary { cursor:pointer; color:var(--brand); font-weight:550; font-size:13px }
+.tj-graph details[open] summary { margin-bottom:5px }
+.tj-graph .tj-gr-error { font-size:12px; line-height:1.6; color:var(--danger); padding-top:4px }
+.tj-graph .tj-gr-error:empty { display:none }
+.tj-graph .tj-params { border-block:1px solid var(--line); padding-block:15px; gap:12px }
+.tj-graph .tj-params input[type=number] { width:84px; font-size:14px; padding:5px 8px; min-height:31px; text-align:center; font-variant-numeric:tabular-nums; border-radius:7px }
+.tj-graph input[type=range] { margin:9px 0 0; width:100%; accent-color:var(--brand); cursor:ew-resize; height:12px }
+.tj-graph .tj-gr-checks { gap:8px; font-size:13px }
+.tj-graph .tj-gr-checks label { display:flex; align-items:center; gap:5px; cursor:pointer }
+.tj-graph input[type=checkbox] { width:15px; height:15px; margin:0; accent-color:var(--brand) }
+.tj-graph .tj-zoom { gap:1px; flex-wrap:nowrap }
+.tj-graph .tj-zoom-label { font:600 13px system-ui; color:var(--ink); min-width:56px; padding:5px; font-variant-numeric:tabular-nums }
+.tj-graph .tj-zoom-label:hover { color:var(--brand) }
+.tj-graph .tj-plane-box { position:relative; width:100%; max-width:max(550px,calc((100vh - 350px)*1.33)); margin:auto }
+.tj-graph .tj-plane,.tj-graph .tj-grid-view { border:1px solid var(--line); border-radius:12px; overflow:hidden }
+.tj-graph .tj-plane { user-select:none; touch-action:none; cursor:grab }
+.tj-graph .tj-plane:focus-visible { outline:2px solid var(--brand); outline-offset:1px }
+.tj-graph .tj-plane.tj-dragging { cursor:grabbing }
+.tj-graph .tj-plane svg { width:100%; height:auto; display:block }
+.tj-graph .tj-cursor { position:absolute; top:0; height:100%; border-left:1px dashed #718293; pointer-events:none }
+.tj-graph .tj-tooltip { position:absolute; border-radius:8px; padding:7px 11px; font:600 13px/1.6 Consolas,monospace; background:white; border:1px solid var(--line); box-shadow:0 3px 18px #21465d1f; pointer-events:none }
+.tj-graph .tj-gr-message { position:absolute; text-align:center; bottom:14px; left:50%; transform:translateX(-50%); width:max-content; max-width:94%; border:1px solid var(--line); padding:8px 12px; border-radius:9px; background:#fffcf3; color:#86550a; pointer-events:none; font-size:13px }
+.tj-graph .tj-formulas { gap:9px 20px; font:15px/1.5 Consolas,monospace; overflow-wrap:anywhere }
+.tj-graph .tj-formulas i { display:inline-block; width:10px; height:10px; border-radius:50% }
+.tj-graph .tj-formulas small { color:var(--muted); font-size:13px }
+.tj-graph .tj-formulas:empty { display:none }
+.tj-graph .tj-grid-edit { display:grid; grid-template-columns:12px repeat(3,minmax(0,1fr)); gap:7px; align-items:end }
+.tj-graph .tj-grid-edit .tj-var { line-height:40px }
+.tj-graph .tj-grid-edit input { padding-inline:7px; font-size:14px; font-weight:400 }
+.tj-graph .tj-grid-view { display:grid; place-items:center; min-height:260px; padding:10px }
+.tj-graph .tj-grid-view svg { width:100%; height:auto; max-height:62vh }
+.tj-graph .tj-gr-separator { border-top:1px solid var(--line); margin-top:4px }
+.tj-graph.tj-present { position:fixed; inset:0; z-index:500; background:var(--bg); padding:20px; overflow:auto; overscroll-behavior:contain }
+.tj-graph.tj-present .tj-plane-box { max-width:min(100%,calc((100vh - 205px)*1.3333)) }
+@media(max-width:980px) {
+  .tj-graph .tj-plane-box { max-width:none }
+  .tj-graph .tj-grid-edit { grid-template-columns:24px repeat(3,minmax(0,1fr)) }
+  .tj-graph .tj-params { display:grid; grid-template-columns:repeat(auto-fit,minmax(115px,1fr)); gap:17px }
+  .tj-graph.tj-present { display:flex; flex-direction:column; padding:10px }
+  .tj-graph.tj-present .tj-visual { order:-1 }
+  .tj-graph.tj-present .panel { width:100% }
+  .tj-graph.tj-present .tj-plane-box { max-width:none }
+}
+@media(max-width:620px) {
+  .tj-graph .tj-visual { padding:12px }
+  .tj-graph .tj-visual .icon-btn { height:30px; width:27px }
+  .tj-graph .tj-visual .between { gap:6px }
+  .tj-graph .tj-visual .row { gap:4px }
+  .tj-graph .tj-visual .tj-zoom { gap:0 }
+  .tj-graph .tj-visual .tj-zoom-label { min-width:42px; padding:0 }
+  .tj-graph .tj-visual .btn { padding-inline:8px; font-size:12px }
+  .tj-graph .tj-formulas { font-size:13px }
+}

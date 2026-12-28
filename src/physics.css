@@ -1,0 +1,48 @@
+.phys-box { font-variant-numeric: tabular-nums; }
+.phys-box .phys-title { display: flex; gap: 8px; align-items: center; }
+.phys-box .phys-divider { height: 1px; background: var(--line); }
+.phys-box .phys-label { font-weight: 550; font-size: 13px; }
+.phys-box .phys-result { color: var(--brand); font-weight: 650; }
+.phys-box input[type=range] { margin: 0; width: 100%; cursor: pointer; min-width: 0; accent-color: var(--brand); }
+.phys-box .phys-slider { display: flex; align-items: center; gap: 10px; }
+.phys-box .phys-slider button { flex-shrink: 0; }
+.phys-box .phys-slider button:disabled { opacity: .34; cursor: default; }
+.phys-box .phys-display { min-width: 0; }
+.phys-display > svg { width: 100%; height: auto; display: block; user-select: none; touch-action: none; }
+.phys-display .phys-meter { cursor: crosshair; max-width: 770px; margin: auto; }
+.phys-box .phys-seg { width: 100%; display: flex; }
+.phys-box .phys-seg button { flex: 1; white-space: nowrap; }
+.phys-box .phys-quiz { border: 1px solid var(--line); background: var(--bg); padding: 16px; border-radius: 12px; display: grid; gap: 10px; }
+.phys-box .phys-quiz p { min-height: 42px; }
+.phys-box .phys-quiz strong { color: var(--brand); font-size: 23px; }
+.phys-box .phys-quiz .phys-unset { color: var(--muted); font-size: 17px; }
+.phys-box .phys-scenery { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.phys-box .phys-scenery button { padding: 7px 4px; min-height: 38px; line-height: 1.3; font-size: 13px; }
+.phys-box .phys-scenery .phys-chosen,.phys-box .phys-choice.phys-chosen { color: var(--brand); border-color: var(--brand); background: var(--soft); }
+.phys-box .phys-choices { display: flex; flex-wrap: wrap; gap: 6px; }
+.phys-box .phys-choice { display: inline-flex; align-items: center; padding: 5px 10px; gap: 7px; border-radius: 8px; background: white; border: 1px solid var(--line); line-height: 20px; font-weight: 550; }
+.phys-box .phys-chip { display: block; width: 8px; height: 8px; border-radius: 50%; }
+.phys-box .phys-field { display: flex; gap: 10px; align-items: center; font-size: 13px; }
+.phys-box .phys-field > span { flex: 0 0 auto; }
+.phys-box .phys-field input:not([type=range]) { min-width: 0; flex: 1; min-height: 35px; height: 35px; padding: 4px 8px; }
+.phys-box .phys-field input[type=number] { flex: 0 0 68px; }
+.phys-box .phys-label-field { flex: 1; }
+.phys-box .phys-field .icon-btn { flex-shrink: 0; color: var(--danger); }
+.phys-box .phys-swatches { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+.phys-box .phys-swatches button { height: 22px; width: 22px; background: var(--dot); border-radius: 50%; border: 2px solid white; }
+.phys-box .phys-swatches button[aria-pressed=true] { box-shadow: 0 0 0 1.5px var(--dot); }
+.phys-box .phys-check { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.phys-box .phys-check input { width: 15px; height: 15px; margin: 0; accent-color: var(--brand); }
+.phys-box .phys-force { border: 1px solid var(--line); border-radius: 12px; }
+.phys-box .phys-field[hidden],.phys-box [hidden] { display: none; }
+.phys-box .phys-compact { gap: 12px; }
+.phys-box .phys-note { font-size: 12px; }
+.phys-box .phys-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 9px; }
+@media (max-width: 980px) {
+  .phys-box > .phys-display { grid-row: 1; }
+  .phys-box .phys-display > svg { max-height: 54vh; }
+}
+@media (max-width: 520px) {
+  .phys-box .phys-display { padding: 14px; gap: 12px; }
+  .phys-box .phys-toolbar { gap: 6px; }
+}

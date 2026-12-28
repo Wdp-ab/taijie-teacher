@@ -1,0 +1,64 @@
+.tf-board{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,29%);gap:20px;align-items:start;container-type:inline-size}
+.tf-editor,.tf-presets,.ts-wrap{min-width:0}
+.tf-editor .section-title small{font-weight:500;font-size:12px;color:var(--muted);padding-left:5px}
+.tf-zoom{font-variant-numeric:tabular-nums;font-size:13px;color:var(--muted)}
+.tf-zoom span{min-width:38px;text-align:center}
+.tf-window{overflow:auto;max-height:310px;border:1px solid var(--line);border-radius:14px;background-color:#f8fbfc;background-image:radial-gradient(#dce7eb .9px,transparent .9px);background-size:18px 18px}
+.tf-preview{width:max-content;min-width:100%;min-height:148px;display:flex;align-items:center;justify-content:center;color:#17232b;font-size:24px;padding:24px}
+.tf-preview .katex-display{margin:0}
+.tf-err{font-size:13px;white-space:normal;color:var(--danger);max-width:240px;overflow-wrap:anywhere}
+.tf-editor .tf-exports{gap:8px}
+.tf-exports .btn{flex:1;white-space:nowrap;padding-inline:10px;font-size:13px}
+.tf-exports .btn:disabled,.tf-editor .icon-btn:disabled{opacity:.45;cursor:not-allowed}
+.tf-editor .tf-desc{margin-top:-7px;font-size:12px;line-height:1.8}
+.tf-rule{border-top:1px solid var(--line)}
+.tf-editor #tf-src{font:15px/1.6 Consolas,Monaco,monospace;resize:vertical;min-height:86px;max-height:340px;padding:12px 14px;margin-top:-4px}
+.tf-keys,.tf-ops{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.tf-keys button,.tf-ops button,.tf-examples button,.ts-list button{border:1px solid var(--line);border-radius:10px;transition:background-color .16s,border-color .16s;color:var(--ink);background:white}
+.tf-keys button{display:flex;align-items:center;justify-content:center;min-height:50px;gap:8px;padding:4px;color:var(--muted);font-size:12px}
+.tf-keys button>span{font-size:14px;color:var(--ink)}
+.tf-keys button:last-child>span{font-size:11px}
+.tf-ops{margin-top:-8px;grid-template-columns:repeat(9,minmax(0,1fr))}
+.tf-ops button{font-size:18px;font-family:"Cambria Math",Georgia,serif;min-height:35px}
+.tf-examples{display:flex;flex-direction:column;gap:6px}
+.tf-examples button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:10px 12px;max-width:100%;text-align:left}
+.tf-examples button>span:first-child{font-size:12px;color:var(--muted)}
+.tf-examples button>span:last-child{line-height:1.65;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;padding:2px 0}
+.tf-examples button.tf-on,.tf-keys button:hover,.tf-ops button:hover,.tf-examples button:hover,.ts-list button:hover{background:var(--soft);border-color:color-mix(in srgb,var(--brand),white 66%);color:var(--brand)}
+.tf-examples button.tf-on>span:first-child{color:var(--brand);font-weight:600}
+.ts-search{display:flex;align-items:center;position:relative;width:min(100%,360px)}
+.ts-search .ui-icon{position:absolute;left:14px;color:var(--muted)}
+.ts-search input[type=search]{padding-left:40px}
+.ts-combine[hidden]{display:none}
+.ts-combine input{flex:1;min-width:140px;font-size:18px;font-family:"Cambria Math","Microsoft YaHei",sans-serif}
+.ts-wrap .ts-tabs{gap:5px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.ts-tabs button{padding:8px 14px;font-weight:500;border-radius:9px;color:var(--muted);font-size:14px}
+.ts-tabs button:hover,.ts-tabs .active{background:var(--soft);color:var(--brand)}
+.ts-tabs .active{font-weight:650}
+.ts-list{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(102px,100%),1fr))}
+.ts-list button{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;gap:7px;padding:14px 3px 12px;min-height:96px}
+.ts-list strong{font:normal 28px/36px 'Cambria Math',Georgia,'Microsoft YaHei',sans-serif;overflow-wrap:anywhere;max-width:100%}
+.ts-list span{font-size:12px;color:var(--muted)}
+.ts-list button.ts-copied,.ts-list button:active{background:var(--brand);color:white}
+.ts-list button.ts-copied span,.ts-list button:active span{color:white}
+.ts-list .empty{grid-column:1/-1}
+@container(max-width:860px){
+  .tf-keys button{flex-direction:column;gap:6px;padding-block:8px}
+  .tf-keys button>span{display:grid;place-items:center;height:34px}
+  .tf-exports .btn{flex:1 1 calc(50% - 8px)}
+}
+@media(max-width:1060px){
+  .tf-board{grid-template-columns:minmax(0,1fr)}
+  .tf-examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:540px){
+  .tf-window .tf-preview{font-size:20px;min-height:110px}
+  .tf-keys,.tf-ops{gap:5px}
+  .tf-board .tf-editor,.tf-board .tf-presets,.ts-wrap.panel{padding:14px}
+  .tf-ops button{padding:0}
+  .ts-tabs button{font-size:13px;padding:7px 10px}
+  .ts-list{grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:7px}
+  .ts-list button{min-height:86px}
+  .ts-combine input{flex-basis:100%}
+  .tf-examples{grid-template-columns:1fr}
+}

@@ -1,0 +1,66 @@
+.exp-tool .exp-input, .exp-tool .exp-result { min-width: 0; }
+.exp-tool .exp-input { gap: 15px; }
+.exp-tool .exp-input textarea {
+  resize: vertical;
+  padding: 10px 14px;
+  min-height: 142px;
+  line-height: 1.6;
+  font-size: 14px;
+  font-family: Consolas, monospace;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  tab-size: 11;
+}
+.exp-tool .exp-small { font-size: 12px; font-weight: 400; }
+.exp-tool .exp-error { color: var(--danger); line-height: 1.65; font-size: 12px; }
+.exp-tool .exp-axis { display: grid; grid-template-columns: 1.7fr 1fr; gap: 10px; }
+.exp-tool .exp-axis .field { min-width: 0; }
+.exp-tool .exp-controls { gap: 16px; }
+.exp-tool .exp-controls label {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink);
+  font-size: 13px;
+}
+.exp-tool .exp-controls input { width: 16px; height: 16px; accent-color: var(--brand); cursor: pointer; margin: 0; }
+.exp-tool .exp-chart { min-width: 0; width: 100%; }
+.exp-tool .exp-chart>svg { width: 100%; height: auto; display: block; }
+.exp-tool .exp-chart circle:has(title):hover { fill: #184d6e; }
+.exp-tool .exp-chart .empty {
+  min-height: 280px;
+  border-radius: 14px;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--muted);
+}
+.exp-tool .exp-stats {
+  border-radius: 14px;
+  padding: 15px 20px;
+  background: var(--soft);
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.exp-tool .exp-equation {
+  color: var(--brand);
+  font: 600 18px/1.4 Cambria, Georgia, serif;
+  overflow-wrap: anywhere;
+}
+.exp-tool .exp-metrics { margin-top: 11px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.exp-tool .exp-metrics>div { display: flex; flex-direction: column; gap: 4px; }
+.exp-tool .exp-metrics>div+div { border-left: 1px solid #087f7624; padding-left: 15%; }
+.exp-tool .exp-metrics span { color: #54716e; font-size: 12px; }
+.exp-tool .exp-metrics strong { font-size: 16px; font-weight: 600; overflow-wrap: anywhere; }
+.exp-tool .exp-footer { margin-top: 1px; }
+.exp-tool .exp-footer button:disabled { cursor: not-allowed; opacity: .5; }
+@media (max-width: 550px) {
+  .exp-tool .exp-metrics>div+div { padding-left: 9%; }
+  .exp-tool .exp-metrics strong { font-size: 14px; }
+  .exp-tool .exp-stats { padding: 12px; }
+  .exp-tool .exp-footer .btn { font-size: 13px; padding-inline: 10px; }
+}
